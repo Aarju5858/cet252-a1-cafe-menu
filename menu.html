@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant Menu - Minimalist Blue</title>
+    <title>Restaurant Menu - Bold Red</title>
     <style>
         * {
             margin: 0;
@@ -12,8 +12,8 @@
         }
 
         body {
-            font-family: 'Roboto', sans-serif;
-            background: linear-gradient(180deg, #e3f2fd 0%, #bbdefb 100%);
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -22,83 +22,93 @@
         }
 
         .menu-container {
-            background: #ffffff;
+            background: #000000;
             width: 100%;
-            max-width: 720px;
-            padding: 70px 60px;
+            max-width: 700px;
+            padding: 65px 55px;
             border-radius: 0;
-            box-shadow: 0 4px 20px rgba(33, 150, 243, 0.1);
-            border-top: 5px solid #2196f3;
+            box-shadow: 0 15px 50px rgba(220, 53, 69, 0.3);
+            border: 3px solid #dc3545;
+            position: relative;
+        }
+
+        .menu-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #dc3545;
         }
 
         .menu-title {
-            font-size: 56px;
+            font-size: 72px;
             text-align: center;
-            margin-bottom: 15px;
-            color: #1565c0;
-            font-weight: 300;
-            letter-spacing: 3px;
+            margin-bottom: 5px;
+            color: #dc3545;
+            font-weight: 700;
+            letter-spacing: 2px;
         }
 
         .menu-hours {
             text-align: center;
-            font-size: 12px;
-            color: #2196f3;
+            font-size: 13px;
+            color: #dc3545;
             margin-bottom: 50px;
             text-transform: uppercase;
-            letter-spacing: 2px;
-            font-weight: 400;
+            letter-spacing: 1.5px;
+            font-weight: 500;
         }
 
         .section-title {
-            font-size: 18px;
-            font-weight: 400;
-            color: #1565c0;
+            font-size: 22px;
+            font-weight: 700;
+            color: #dc3545;
             margin-bottom: 30px;
-            border-bottom: 1px solid #2196f3;
-            padding-bottom: 12px;
+            border-bottom: 2px solid #dc3545;
+            padding-bottom: 10px;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 1px;
         }
 
         .menu-item {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            margin-bottom: 35px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid #e3f2fd;
+            margin-bottom: 32px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #333333;
         }
 
         .item-info {
             flex: 1;
-            margin-right: 25px;
+            margin-right: 20px;
         }
 
         .item-name {
-            font-size: 16px;
-            font-weight: 500;
-            color: #1565c0;
-            margin-bottom: 8px;
-            letter-spacing: 0.5px;
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 6px;
         }
 
         .item-description {
             font-size: 13px;
-            color: #666666;
-            line-height: 1.6;
-            font-weight: 300;
+            color: #cccccc;
+            line-height: 1.5;
+            font-style: italic;
         }
 
         .item-price {
-            font-size: 16px;
-            color: #2196f3;
-            font-weight: 500;
+            font-size: 18px;
+            color: #dc3545;
+            font-weight: 700;
             white-space: nowrap;
         }
 
         .menu-section {
-            margin-bottom: 50px;
+            margin-bottom: 45px;
         }
 
         .menu-section:last-child {
@@ -109,7 +119,7 @@
 <body>
     <div class="menu-container">
         <h1 class="menu-title">MENU</h1>
-        <p class="menu-hours">Open Daily 8am - 9pm</p>
+        <p class="menu-hours">Open 8am to 9pm Every Day</p>
 
         <div class="menu-section">
             <h2 class="section-title">Sandwiches & Wraps</h2>
